@@ -3,58 +3,196 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Donne de la force ❤️</title>
+
+<meta name="description" content="Découvre notre projet et nos nouveautés.">
+
 <style>
-*{box-sizing:border-box}
-body{
-margin:0;min-height:100vh;display:grid;place-items:center;
-padding:20px;font-family:Arial;color:white;
-background:radial-gradient(circle at top left,#493078,#090b18 65%);
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-main{
-width:min(100%,650px);padding:40px 25px;text-align:center;
-border:1px solid #ffffff25;border-radius:25px;
-background:#17172eee;box-shadow:0 20px 70px #0008;
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    color: white;
+    background:
+        radial-gradient(circle at 15% 15%, #642d91, transparent 40%),
+        radial-gradient(circle at 85% 85%, #81265f, transparent 40%),
+        #080914;
 }
-h1{font-size:clamp(38px,8vw,60px)}
-h1 span{color:#d18aff}
-p{color:#c0c0d5;line-height:1.8}
-.info{padding:20px;background:#ffffff0b;border-radius:15px;margin:25px 0}
-.btn{
-display:block;padding:21px 12px;border-radius:15px;
-background:linear-gradient(90deg,#ff4fa3,#9874ff);
-color:white;text-decoration:none;font-weight:bold;font-size:17px;
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    padding: 45px 30px;
+    text-align: center;
+    border-radius: 28px;
+    border: 1px solid rgba(255,255,255,0.12);
+    background: rgba(25, 23, 48, 0.94);
+    box-shadow: 0 20px 80px rgba(0,0,0,0.5);
 }
-small{display:block;color:#aaa;margin-top:18px;line-height:1.6}
+
+.tag {
+    display: inline-block;
+    padding: 10px 18px;
+    border: 1px solid #a87cff;
+    border-radius: 30px;
+    color: #d7baff;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+h1 {
+    margin-top: 30px;
+    font-size: clamp(38px, 8vw, 58px);
+    line-height: 1.1;
+}
+
+h1 span {
+    background: linear-gradient(90deg, #ff65b5, #a77aff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.description {
+    margin-top: 22px;
+    color: #c4c1d9;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.info {
+    margin-top: 32px;
+    padding: 24px;
+    text-align: left;
+    border-radius: 18px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.09);
+}
+
+.info h2 {
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.info p {
+    color: #bdbbd0;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.ad-title {
+    margin-top: 35px;
+    color: #d6baff;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.ad-button {
+    display: block;
+    margin-top: 17px;
+    padding: 22px 15px;
+    border-radius: 16px;
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    background: linear-gradient(100deg, #ff4fa3, #925bff);
+    box-shadow: 0 10px 35px rgba(174, 85, 255, 0.3);
+    transition: 0.25s;
+}
+
+.ad-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 40px rgba(255, 79, 163, 0.4);
+}
+
+.notice {
+    display: block;
+    margin-top: 18px;
+    color: #9290aa;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+footer {
+    margin-top: 35px;
+    color: #77758f;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+@media(max-width:480px) {
+    .container {
+        padding: 35px 20px;
+    }
+}
 </style>
 </head>
+
 <body>
-<main>
-<h1>Un projet qui<br><span>avance avec vous.</span></h1>
 
-<p>Bienvenue ! Merci de découvrir notre projet
-et de faire partie de cette aventure.</p>
+<div class="container">
 
-<div class="info">
-<h3>❤️ À propos du projet</h3>
-<p>Présente ici ton projet et explique aux visiteurs
-ce qu'ils peuvent découvrir sur ton site.</p>
+    <div class="tag">
+        ✦ BIENVENUE ✦
+    </div>
+
+    <h1>
+        Un projet qui<br>
+        <span>avance avec vous.</span>
+    </h1>
+
+    <p class="description">
+        Bienvenue sur notre espace !
+        Découvre notre projet, nos nouveautés
+        et participe librement à cette aventure.
+    </p>
+
+    <div class="info">
+        <h2>❤️ Notre projet</h2>
+        <p>
+            Ici, nous partageons notre aventure
+            avec notre communauté.
+            Merci à tous ceux qui prennent le temps
+            de découvrir notre univers !
+        </p>
+    </div>
+
+    <p class="ad-title">
+        PUBLICITÉ PARTENAIRE
+    </p>
+
+    <a
+        class="ad-button"
+        href="https://uplcm.com/4/12415739"
+        target="_blank"
+        rel="nofollow sponsored noopener noreferrer"
+    >
+        Découvrir une offre partenaire ↗
+    </a>
+
+    <small class="notice">
+        Lien publicitaire externe.
+        La consultation est facultative.
+        Aucun clic n'est obligatoire.
+    </small>
+
+    <footer>
+        MERCI POUR TA VISITE ❤️
+    </footer>
+
 </div>
 
-<p>CONTENU PUBLICITAIRE</p>
-
-<a class="btn"
-href="https://uplcm.com/4/12415739"
-target="_blank"
-rel="noopener noreferrer">
-Découvrir une offre partenaire ↗
-</a>
-
-<small>Ce lien partenaire est facultatif.
-Aucun clic n'est obligatoire et aucune récompense
-n'est promise en échange d'un clic.</small>
-
-</main>
 </body>
 </html>
