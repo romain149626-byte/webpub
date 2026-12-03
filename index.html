@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b18">
+  <title>Le projet — découvrir nos partenaires</title>
+  <style>
+    :root { --bg:#090b18; --text:#f7f7ff; --muted:#b0b4ce; --pink:#ff62ad; --violet:#9874ff; --cyan:#72eaff; }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; min-height:100vh; display:grid; place-items:center; padding:28px;
+      color:var(--text); font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+      background:radial-gradient(ellipse at 15% 15%,rgba(141,107,255,.23),transparent 38%),
+                 radial-gradient(ellipse at 85% 80%,rgba(255,79,163,.16),transparent 36%),var(--bg);
+    }
+    .glow { position:fixed; width:330px; height:330px; border-radius:50%; filter:blur(95px); opacity:.17; pointer-events:none; }
+    .one { background:var(--violet); top:-160px; right:-80px; } .two { background:var(--pink); bottom:-180px; left:-90px; }
+    main {
+      width:min(100%,660px); position:relative; padding:clamp(28px,6vw,58px);
+      border:1px solid rgba(255,255,255,.13); border-radius:30px;
+      background:linear-gradient(145deg,rgba(28,32,63,.92),rgba(13,15,32,.92));
+      box-shadow:0 30px 100px rgba(0,0,0,.42),inset 0 1px rgba(255,255,255,.08);
+    }
+    .pill { display:inline-flex; gap:8px; align-items:center; padding:8px 13px; border:1px solid rgba(102,230,255,.25); border-radius:99px; color:#b8f5ff; background:rgba(102,230,255,.07); font-size:11px; font-weight:800; letter-spacing:.13em; text-transform:uppercase; }
+    h1 { margin:24px 0 14px; font-size:clamp(38px,8vw,62px); line-height:1; letter-spacing:-.055em; }
+    h1 span { background:linear-gradient(90deg,#fff 5%,#ff8cc4 48%,#a795ff 95%); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .lead { max-width:500px; color:var(--muted); font-size:16px; line-height:1.75; }
+    .section { margin-top:28px; padding:20px; border:1px solid rgba(255,255,255,.09); border-radius:18px; background:rgba(255,255,255,.035); }
+    .section h2 { margin:0 0 8px; font-size:16px; }
+    .section p { margin:0; color:var(--muted); font-size:14px; line-height:1.7; }
+    .ad-label { margin:28px 0 12px; color:#c7c9dc; font-size:12px; font-weight:750; letter-spacing:.12em; text-transform:uppercase; }
+    .partner-button {
+      display:flex; justify-content:center; align-items:center; gap:12px; width:100%; min-height:64px;
+      padding:15px 20px; border:0; border-radius:17px; color:white; text-decoration:none; text-align:center;
+      font-size:16px; font-weight:850; background:linear-gradient(100deg,#ff4fa3,#a46bff 60%,#6d8dff);
+      box-shadow:0 12px 35px rgba(174,87,255,.28),inset 0 1px rgba(255,255,255,.3);
+      transition:transform .18s ease,filter .18s ease;
+    }
+    .partner-button:hover { transform:translateY(-3px); filter:brightness(1.08); }
+    .partner-button:focus-visible { outline:3px solid white; outline-offset:4px; }
+    .disclosure { margin:12px 2px 0; color:#9298b6; font-size:12px; line-height:1.6; }
+    footer { margin-top:32px; color:#737995; text-align:center; font-size:11px; letter-spacing:.06em; }
+    @media(prefers-reduced-motion:reduce) { * { transition:none!important; } }
+  </style>
+</head>
+<body>
+  <div class="glow one"></div><div class="glow two"></div>
+  <main>
+    <div class="pill"><span style="color:#72eaff">✦</span> Bienvenue</div>
+    <h1>Un projet qui<br><span>avance avec vous.</span></h1>
+    <p class="lead">
+      Merci de prendre le temps de découvrir notre espace. Nous partageons ici
+      les actualités et les nouveautés du projet. Les liens partenaires sont
+      facultatifs : vous choisissez librement de les consulter ou non.
+    </p>
+
+    <section class="section">
+      <h2>À propos du projet</h2>
+      <p>
+        Présentez ici votre projet avec vos propres mots : ce que vous proposez,
+        à qui il s'adresse et ce que les visiteurs peuvent découvrir sur votre site.
+        Remplacez ce texte par une description réelle avant de soumettre votre site
+        à une régie publicitaire.
+      </p>
+    </section>
+
+    <p class="ad-label">Lien partenaire — contenu publicitaire</p>
+    <!-- Remplace # par le lien Direct Link fourni par Monetag, si ce placement
+         et son libellé ont été autorisés pour votre site. -->
+    <a class="partner-button" id="partnerLink" href="#" target="_blank" rel="noopener noreferrer">
+      Découvrir une offre partenaire <span aria-hidden="true">↗</span>
+    </a>
+    <p class="disclosure">
+      Ce lien mène vers une page externe proposée par un partenaire publicitaire.
+      La consultation est facultative. Vous pouvez revenir sur ce site à tout moment.
+    </p>
+    <footer>MERCI DE VOTRE VISITE · LIEN PARTENAIRE SIGNALÉ</footer>
+  </main>
+  <script>
+    // Ajoutez ici votre Direct Link uniquement après confirmation de Monetag
+    // que ce placement et cette présentation sont autorisés.
+    const PARTNER_URL = "";
+    const link = document.getElementById("partnerLink");
+    link.addEventListener("click", function (event) {
+      if (!PARTNER_URL) {
+        event.preventDefault();
+        alert("Le lien partenaire n'est pas encore configuré.");
+        return;
+      }
+      link.href = PARTNER_URL;
+    });
+  </script>
+</body>
+</html>
