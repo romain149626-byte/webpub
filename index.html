@@ -1,13 +1,14 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
+<script src="https://quge5.com/88/tag.min.js" data-zone="320105" async data-cfasync="false"></script>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Donne de la force ❤️</title>
 <meta name="description" content="Découvre le projet et suis son avancée.">
 <meta name="theme-color" content="#080914">
-<meta property="og:title" content="Donne de la force ❤️">
-<meta property="og:description" content="Un projet qui avance avec sa communauté.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,49 +18,41 @@
 :root {
   --bg: #080914;
   --card: #15132b;
-  --line: rgba(255, 255, 255, .12);
+  --line: rgba(255,255,255,.12);
   --text: #f4f2ff;
   --muted: #b9b6d0;
   --pink: #ff4fa3;
   --violet: #925bff;
-  --font: "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --font: "Bricolage Grotesque", system-ui, sans-serif;
 }
-
 * { margin: 0; padding: 0; box-sizing: border-box; }
-
 body {
   min-height: 100vh;
-  min-height: 100dvh;
   display: grid;
   place-items: center;
   padding: 24px 16px;
   font-family: var(--font);
   color: var(--text);
   background:
-    radial-gradient(60% 50% at 10% 0%, rgba(146, 91, 255, .35), transparent 70%),
-    radial-gradient(60% 50% at 90% 100%, rgba(255, 79, 163, .28), transparent 70%),
+    radial-gradient(60% 50% at 10% 0%, rgba(146,91,255,.35), transparent 70%),
+    radial-gradient(60% 50% at 90% 100%, rgba(255,79,163,.28), transparent 70%),
     var(--bg);
 }
-
 .card {
   width: 100%;
   max-width: 560px;
-  padding: clamp(28px, 6vw, 48px);
+  padding: clamp(28px,6vw,48px);
   text-align: center;
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 28px;
-  box-shadow: 0 24px 80px rgba(0, 0, 0, .55);
+  box-shadow: 0 24px 80px rgba(0,0,0,.55);
 }
-
 h1 {
-  font-size: clamp(34px, 8vw, 52px);
+  font-size: clamp(34px,8vw,52px);
   font-weight: 800;
   line-height: 1.08;
-  letter-spacing: -.02em;
-  text-wrap: balance;
 }
-
 .lead {
   margin: 18px auto 0;
   max-width: 44ch;
@@ -67,76 +60,63 @@ h1 {
   font-size: 17px;
   line-height: 1.65;
 }
-
 .about {
   margin-top: 32px;
   padding: 20px 22px;
   text-align: left;
-  background: rgba(255, 255, 255, .04);
+  background: rgba(255,255,255,.04);
   border: 1px solid var(--line);
   border-radius: 16px;
 }
 .about h2 { font-size: 18px; margin-bottom: 8px; }
-.about p  { color: var(--muted); font-size: 15px; line-height: 1.65; max-width: 60ch; }
-
+.about p {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.65;
+}
 .partner {
   margin-top: 36px;
   padding-top: 28px;
   border-top: 1px solid var(--line);
 }
-
 .badge {
   display: inline-block;
   margin-bottom: 14px;
   padding: 5px 12px;
   font-size: 13px;
   font-weight: 700;
-  color: var(--text);
   border: 1px solid var(--violet);
   border-radius: 999px;
 }
-
 .cta {
   display: block;
   padding: 20px 18px;
   font-family: inherit;
   font-size: 18px;
   font-weight: 700;
-  text-align: center;
   text-decoration: none;
-  color: #fff;
+  color: white;
   border-radius: 16px;
-  background: linear-gradient(100deg, var(--pink), var(--violet));
-  box-shadow: 0 10px 34px rgba(146, 91, 255, .38);
-  transition: transform .2s ease, box-shadow .2s ease;
+  background: linear-gradient(100deg,var(--pink),var(--violet));
+  box-shadow: 0 10px 34px rgba(146,91,255,.38);
+  transition: transform .2s ease;
 }
-.cta:hover  { transform: translateY(-3px); box-shadow: 0 16px 42px rgba(255, 79, 163, .42); }
-.cta:active { transform: translateY(0); }
-.cta:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
-
+.cta:hover { transform: translateY(-3px); }
 .notice {
   margin-top: 14px;
   color: var(--muted);
   font-size: 13px;
   line-height: 1.6;
 }
-
 footer {
   margin-top: 30px;
   color: #8d8aa6;
   font-size: 13px;
 }
-
-@media (prefers-reduced-motion: reduce) {
-  .cta { transition: none; }
-  .cta:hover { transform: none; }
-}
 </style>
 </head>
-
 <body>
 <main class="card">
-
   <h1>Un projet qui avance avec vous.</h1>
 
   <p class="lead">
@@ -153,16 +133,14 @@ footer {
     </p>
   </section>
 
-  <section class="partner" aria-labelledby="partner-label">
-    <span class="badge" id="partner-label">Publicité</span>
-
+  <section class="partner">
+    <span class="badge">Publicité</span>
     <a class="cta"
        href="https://uplcm.com/4/12415739"
        target="_blank"
        rel="sponsored nofollow noopener noreferrer">
       Voir l’offre partenaire
     </a>
-
     <p class="notice">
       Ce bouton ouvre un lien publicitaire dans un nouvel onglet.
       Tu n’es jamais obligé de cliquer.
@@ -170,7 +148,6 @@ footer {
   </section>
 
   <footer>Merci pour ta visite ❤️</footer>
-
 </main>
 </body>
 </html>
