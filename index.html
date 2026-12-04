@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Donne de la force ❤️ | Petit site éditorial indépendant</title>
+<meta name="description" content="Un petit site éditorial indépendant : actualités du site, conseils pratiques et découvertes, écrits simplement.">
+<meta name="theme-color" content="#080914">
+<link rel="canonical" href="https://webpub-ukop.onrender.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Donne de la force ❤️">
+<meta property="og:description" content="Un petit site éditorial indépendant : actualités du site, conseils pratiques et découvertes, écrits simplement.">
+<meta property="og:url" content="https://webpub-ukop.onrender.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700;800&display=swap">
+<style>
+:root{--bg:#080914;--card:#15132b;--line:rgba(255,255,255,.12);--text:#f4f2ff;--muted:#b9b6d0;--pink:#ff4fa3;--violet:#925bff;--grad:linear-gradient(100deg,var(--pink),var(--violet));--font:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{min-height:100vh;display:flex;flex-direction:column;font-family:var(--font);color:var(--text);line-height:1.7;background:radial-gradient(60% 40% at 10% 0,rgba(146,91,255,.3),transparent 70%),radial-gradient(60% 40% at 90% 100%,rgba(255,79,163,.22),transparent 70%),var(--bg);background-attachment:fixed}
+a{color:#e3d3ff}
+.wrap{width:min(100% - 32px,860px);margin-inline:auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;color:#000;padding:8px 12px;border-radius:8px;z-index:20}
+header{position:sticky;top:0;z-index:10;background:rgba(8,9,20,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:12px}
+.logo{font-weight:800;font-size:18px;text-decoration:none;color:var(--text)}
+nav ul{display:flex;gap:4px;list-style:none}
+nav a{display:block;padding:8px 14px;border-radius:999px;text-decoration:none;color:var(--muted);font-size:15px}
+nav a:hover,nav a[aria-current]{color:var(--text);background:rgba(255,255,255,.09)}
+.menu{display:none;font:inherit;font-weight:700;color:var(--text);background:rgba(255,255,255,.08);border:1px solid var(--line);border-radius:999px;padding:8px 16px;cursor:pointer}
+main{flex:1;padding:40px 0 24px}
+h1{font-size:clamp(34px,7vw,52px);line-height:1.1;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(22px,4vw,28px);line-height:1.25;margin:36px 0 10px;font-weight:700}
+h3{font-size:18px;margin-bottom:6px}
+p{margin-top:12px;max-width:68ch;color:#dcd9ee}
+.lead{font-size:18px;color:var(--muted);margin-top:16px}
+.meta{color:var(--muted);font-size:14px;margin-top:4px}
+ul{margin:12px 0 0 20px;max-width:68ch;color:#dcd9ee}li{margin-top:6px}
+article{margin-top:20px;padding:26px;background:var(--card);border:1px solid var(--line);border-radius:22px;scroll-margin-top:84px}
+article h2{margin-top:0}
+.hero{padding:24px 0 8px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-block;padding:15px 26px;font-family:inherit;font-size:16px;font-weight:700;text-align:center;text-decoration:none;color:#fff;border-radius:999px;background:var(--grad);box-shadow:0 8px 28px rgba(146,91,255,.35);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(255,79,163,.4)}
+.btn.alt{background:transparent;border:1px solid var(--violet);box-shadow:none}
+a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:14px}
+.card{display:block;padding:20px;text-decoration:none;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:18px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--violet);transform:translateY(-3px)}
+.card p{color:var(--muted);font-size:15px;margin-top:0}
+.partner{margin-top:48px;padding-top:26px;border-top:1px solid var(--line);text-align:center}
+.partner .btn{display:block;max-width:420px;margin:12px auto 0}
+.badge{display:inline-block;padding:4px 12px;font-size:13px;font-weight:700;border:1px solid var(--violet);border-radius:999px}
+.note{margin:12px auto 0;font-size:13px;color:var(--muted)}
+footer{padding:24px 0 32px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;text-align:center}
+footer p{margin:6px auto;color:var(--muted)}
+@media(max-width:720px){.menu{display:block}nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 16px 16px}nav.open{display:block}nav ul{flex-direction:column}main{padding-top:28px}article{padding:20px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+html{scroll-padding-top:72px}
+.page{padding-top:8px;margin-top:40px}.page+.page{padding-top:40px;border-top:1px solid var(--line)}
+.sec{font-size:clamp(30px,6vw,44px);line-height:1.12;font-weight:800;letter-spacing:-.02em;margin:0}
+.page h3{font-size:clamp(20px,3.5vw,24px);line-height:1.25;margin:28px 0 8px}
+article h3{margin-top:0}.card h3{font-size:18px;margin:0 0 6px}
+
+</style>
+<!-- ===== MONETAG : colle ici, SANS le modifier, le code Monetag déjà présent dans ton ancien index.html ===== -->
+<!-- ===== FIN MONETAG ===== -->
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header><div class="wrap bar">
+<a class="logo" href="#accueil">Donne de la force ❤️</a>
+<button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav"><ul><li><a href="#accueil">Accueil</a></li><li><a href="#actualites">Actualités</a></li><li><a href="#conseils">Conseils et découvertes</a></li><li><a href="#a-propos">À propos</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+</div></header>
+<main id="main" class="wrap">
+<section id="accueil" class="page">
+<section class="hero"><h1>Un projet qui avance avec vous.</h1>
+<p class="lead">Donne de la force est un petit site éditorial indépendant. On y publie des nouvelles du site, des conseils pratiques et des découvertes, écrits simplement et sans jargon.</p>
+<p class="cta-row"><a class="btn" href="#actualites">Lire les actualités</a><a class="btn alt" href="#conseils">Conseils et découvertes</a></p></section>
+<section><h2>Le projet</h2><p>Le but est simple : proposer un endroit calme, lisible sur téléphone comme sur ordinateur, où l’on trouve quelques articles soignés plutôt qu’un flot de contenus. Le site est financé en partie par de la publicité, toujours signalée clairement.</p></section>
+<section><h2>À lire en ce moment</h2><div class="grid">
+<a class="card" href="#nouveautes"><h3>Le site s’agrandit</h3><p>Ce qui change : nouvelles rubriques et pages d’information.</p></a>
+<a class="card" href="#ecrans"><h3>Mieux gérer son temps d’écran</h3><p>Des repères simples, sans culpabiliser.</p></a>
+<a class="card" href="#liens-pub"><h3>Reconnaître un lien publicitaire</h3><p>Naviguer sereinement, en trois réflexes.</p></a>
+</div></section>
+</section>
+<section id="actualites" class="page">
+<h2 class="sec">Actualités</h2><p class="lead">Les nouvelles du site, racontées simplement.</p><article id="nouveautes"><h3>Le site s’agrandit : rubriques et pages d’information</h3><p class="meta">Nouveauté · Décembre 2026</p><p>Le site ne se résume plus à une seule page. Il compte désormais une page d’accueil, cette rubrique d’actualités, une rubrique de conseils et découvertes, une page À propos, une page Contact et une page dédiée à la confidentialité.</p><p>L’objectif est qu’en arrivant, on comprenne tout de suite de quoi il s’agit, qui écrit, et comment le site fonctionne. Chaque page est pensée pour rester agréable à lire sur un petit écran.</p></article><article id="publicite"><h3>Comment la publicité apparaît sur ce site</h3><p class="meta">Transparence · Décembre 2026</p><p>Le site affiche un bouton « Voir l’offre partenaire », toujours accompagné de la mention « Publicité ». Il ouvre un lien externe dans un nouvel onglet. Rien n’est caché derrière un autre intitulé, et personne n’a besoin de cliquer pour lire les articles.</p><p>Le site utilise aussi un service publicitaire tiers, ce qui est détaillé dans la page <a href="#confidentialite">Confidentialité et cookies</a>. Cette publicité aide à couvrir les frais, mais elle ne décide pas du contenu éditorial.</p></article><article id="ligne"><h3>Une ligne éditoriale : peu d’articles, mais soignés</h3><p class="meta">Édito · Décembre 2026</p><p>Plutôt que de publier beaucoup et vite, l’idée est d’écrire des articles utiles, vérifiables et compréhensibles. Les conseils restent généraux et pratiques. Quand un sujet demande un avis spécialisé, par exemple en santé, en droit ou en finance, l’article le dira et renverra vers un professionnel.</p></article>
+</section>
+<section id="conseils" class="page">
+<h2 class="sec">Conseils et découvertes</h2><p class="lead">Des repères concrets pour le quotidien numérique.</p><article id="ecrans"><h3>Mieux gérer son temps d’écran, sans culpabiliser</h3><p class="meta">Conseil · Bien-être numérique</p><p>Inutile de tout couper. Quelques réglages suffisent souvent à reprendre la main.</p><ul><li>Désactive les notifications qui ne sont pas urgentes : tu consultes quand tu le décides.</li><li>Choisis un moment sans écran avant de dormir et laisse le téléphone hors du lit.</li><li>Remplace un réflexe par une autre action : une courte marche, un verre d’eau, un livre.</li><li>Observe ton usage une semaine avant de te fixer une limite réaliste.</li></ul></article><article id="liens-pub"><h3>Reconnaître un lien publicitaire et naviguer sereinement</h3><p class="meta">Conseil · Sécurité en ligne</p><p>Une publicité n’est pas un danger en soi, mais mieux vaut savoir la repérer.</p><ul><li>Cherche la mention « Publicité », « Sponsorisé » ou « Partenaire ».</li><li>Survole le lien (ou appuie longuement sur mobile) pour voir l’adresse réelle avant d’ouvrir.</li><li>Ne saisis jamais mot de passe ni coordonnées bancaires sur une page ouverte depuis une pub.</li><li>Si la page ne t’intéresse pas, ferme l’onglet : tu n’as rien à justifier.</li></ul></article><article id="mots-de-passe"><h3>Des mots de passe solides sans se prendre la tête</h3><p class="meta">Conseil · Sécurité en ligne</p><p>Un bon mot de passe est long et unique. Une phrase de plusieurs mots sans lien évident est plus solide et plus facile à retenir qu’un mot court avec des symboles.</p><ul><li>Un mot de passe différent par service, pour limiter les dégâts en cas de fuite.</li><li>Un gestionnaire de mots de passe évite d’avoir à tout mémoriser.</li><li>Active la double authentification là où elle existe, au moins pour ta messagerie.</li></ul></article>
+</section>
+<section id="a-propos" class="page">
+<h2 class="sec">À propos</h2>
+<p class="lead">Un site indépendant, fait à petite échelle.</p>
+<h3>Pourquoi ce site</h3><p>Donne de la force est né d’une envie simple : partager des contenus clairs et utiles dans un cadre soigné, sans surcharge. Les articles sont écrits pour être lus sur n’importe quel appareil.</p>
+<h3>Qui écrit</h3><p>Le site est édité par une personne, de façon indépendante. <!-- À COMPLÉTER : ton prénom ou pseudo si tu veux le montrer --></p>
+<h3>Comment le site est financé</h3><p>Une partie des frais est couverte par de la publicité, toujours signalée par la mention « Publicité ». Elle n’influence pas les articles. Pour les détails, voir la page <a href="#confidentialite">Confidentialité et cookies</a>.</p>
+<h3>Une remarque, une erreur ?</h3><p>Si tu repères une erreur ou si tu as une suggestion, écris-nous via la page <a href="#contact">Contact</a>.</p>
+</section>
+<section id="contact" class="page">
+<h2 class="sec">Contact</h2>
+<p class="lead">Une question, une remarque, une correction à signaler ?</p>
+<p>Écris-nous par e-mail : <a href="mailto:votre-adresse@exemple.fr">votre-adresse@exemple.fr</a></p>
+<!-- À COMPLÉTER : remplace votre-adresse@exemple.fr (2 fois ci-dessus) par ta vraie adresse e-mail -->
+<p>Merci d’indiquer l’objet de ton message. Les demandes concernant tes données personnelles sont traitées par la même adresse.</p>
+</section>
+<section id="confidentialite" class="page">
+<h2 class="sec">Confidentialité et cookies</h2>
+<p class="meta">Dernière mise à jour : décembre 2026</p>
+<h3>Ce que le site collecte lui-même</h3><p>Le site n’a ni compte utilisateur ni formulaire. Il ne demande aucune donnée personnelle. Comme tout site web, l’hébergeur (Render) peut enregistrer des données techniques de connexion, comme l’adresse IP et le type de navigateur, pour assurer le fonctionnement et la sécurité.</p>
+<h3>Liens publicitaires</h3><p>Le bouton « Voir l’offre partenaire » est un lien publicitaire. Il est signalé par la mention « Publicité » et ouvre un site tiers dans un nouvel onglet. Ce site tiers a sa propre politique de confidentialité, que nous ne contrôlons pas. Cliquer est facultatif.</p>
+<h3>Services publicitaires et cookies</h3><p>Le site utilise un service publicitaire tiers (Monetag). Ce type de service peut utiliser des cookies, des identifiants ou des technologies similaires sur ton appareil, selon sa propre politique. Tu peux refuser ou supprimer les cookies dans les réglages de ton navigateur, ou utiliser un bloqueur de publicités.</p>
+<h3>Tes droits</h3><p>Tu peux demander l’accès, la rectification ou la suppression des données qui te concernent en écrivant via la page <a href="#contact">Contact</a>. En cas de désaccord, tu peux saisir la CNIL (cnil.fr).</p>
+</section>
+
+<section class="partner" aria-label="Publicité">
+<span class="badge">Publicité</span>
+<a class="btn" href="https://uplcm.com/4/12415739" target="_blank" rel="sponsored nofollow noopener noreferrer">Voir l’offre partenaire</a>
+<p class="note">Ce bouton ouvre un lien publicitaire dans un nouvel onglet. Il est facultatif et ne change rien à ta visite.</p>
+</section>
+</main>
+<footer><div class="wrap">
+<p>© <span id="y">2026</span> Donne de la force. Les liens publicitaires sont signalés comme tels.</p>
+<p><a href="#confidentialite">Confidentialité et cookies</a> · <a href="#contact">Contact</a> · <a href="#a-propos">À propos</a></p>
+</div></footer>
+<script>
+(function(){var b=document.querySelector('.menu'),n=document.getElementById('nav'),y=document.getElementById('y');
+if(y){y.textContent=new Date().getFullYear();}
+if(b&&n){b.addEventListener('click',function(){b.setAttribute('aria-expanded',n.classList.toggle('open'))});
+n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false')}});}})();
+</script>
+</body>
+</html>
